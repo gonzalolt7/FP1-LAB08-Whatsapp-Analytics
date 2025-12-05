@@ -101,7 +101,7 @@ def test_detecta_dia_mas_activo():
 def test_analiza_palabras_caracteristicas():
     print("Probando analiza_palabras_caracteristicas...")
     mensajes = [
-        Mensaje(date(2024, 1, 1), time(10, 0), "Usuario1", "Hola mundo hola"),
+        Mensaje(date(2024, 1, 1), time(10, 0), "Usuario1", "Hola mundo"),
         Mensaje(date(2024, 1, 2), time(11, 0), "Usuario2", "Hola adios"),
         Mensaje(date(2024, 1, 3), time(12, 0), "Usuario1", "mundo python"),
     ]
@@ -117,11 +117,11 @@ def test_analiza_palabras_caracteristicas():
 
 
 test_calcula_rango_fechas()
-#test_filtra_mensajes_por_fechas()
-#test_cuenta_mensajes_por_usuario()
-#test_cuenta_mensajes_por_hora()
-#test_cuenta_mensajes_por_dia_semana()
-#test_calcula_longitud_media_por_usuario()
-#test_detecta_dia_mas_activo()
-#test_analiza_palabras_frecuentes()
+test_filtra_mensajes_por_fechas()
+test_cuenta_mensajes_por_usuario()
+test_cuenta_mensajes_por_hora()
+test_cuenta_mensajes_por_dia_semana()
+test_calcula_longitud_media_por_usuario()
+test_detecta_dia_mas_activo()
+test_analiza_palabras_caracteristicas()
 print("Todos los tests pasaron correctamente.")
